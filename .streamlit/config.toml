@@ -1,0 +1,7 @@
+[server]
+# Default 8501 is often blocked or in use on Windows (WinError 10013)
+port = 8502
+headless = true
+
+[browser]
+gatherUsageStats = false
